@@ -12,12 +12,130 @@
     
     <copyright>本博客所有文章除特别声明外，均采用 BY-NC-SA 许可协议。转载请注明出处！</copyright>
     
-    <lastBuildDate>Sun, 15 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:00:00 +0800</lastBuildDate>
     
     
     <atom:link href="https://yongw2595.github.io/post/index.xml" rel="self" type="application/rss&#43;xml" />
     
 
+    
+    
+
+    <item>
+      <title>2026年11月23日—11月29日学习周报</title>
+      <link>https://yongw2595.github.io/post/2026-11-23_to_2026-11-29-weekly-report/</link>
+      <pubDate>Sun, 29 Nov 2026 13:00:00 &#43;0800</pubDate>
+      <author>xxx@example.com (reimu)</author>
+      <guid>https://yongw2595.github.io/post/2026-11-23_to_2026-11-29-weekly-report/</guid>
+      <description>
+        <![CDATA[<h1>2026年11月23日—11月29日学习周报</h1><p>作者：reimu（xxx@example.com）</p>
+        
+          <h1 id="2026年11月23日11月29日学习周报">
+<a class="header-anchor" href="#2026%e5%b9%b411%e6%9c%8823%e6%97%a511%e6%9c%8829%e6%97%a5%e5%ad%a6%e4%b9%a0%e5%91%a8%e6%8a%a5"></a>
+2026年11月23日—11月29日学习周报
+</h1><h2 id="一本周学习内容">
+<a class="header-anchor" href="#%e4%b8%80%e6%9c%ac%e5%91%a8%e5%ad%a6%e4%b9%a0%e5%86%85%e5%ae%b9"></a>
+一、本周学习内容
+</h2><h3 id="11月23日">
+<a class="header-anchor" href="#11%e6%9c%8823%e6%97%a5"></a>
+11月23日
+</h3><p>准备机器学习考试。</p>
+<h3 id="11月24日">
+<a class="header-anchor" href="#11%e6%9c%8824%e6%97%a5"></a>
+11月24日
+</h3><p>准备机器学习考试。</p>
+<h3 id="11月25日">
+<a class="header-anchor" href="#11%e6%9c%8825%e6%97%a5"></a>
+11月25日
+</h3><p>整理IEBins的核心思想，构思迁移其核心思想：将预测范围划分成多个Bins，每次确定一个bin作为落点，以这个bin为基础缩小范围。</p>
+<h3 id="11月26日">
+<a class="header-anchor" href="#11%e6%9c%8826%e6%97%a5"></a>
+11月26日
+</h3><p>整理YOLO-UML的可用模块，考虑迁移D3和RepDown以显示扩大感受野的同时不显著增加甚至是减少参数量，同时考虑加入模块后会产生的问题。整理UCAN的大核特征提炼。</p>
+<h3 id="11月27日">
+<a class="header-anchor" href="#11%e6%9c%8827%e6%97%a5"></a>
+11月27日
+</h3><p>阅读有关单目深度估计的综述，了解有关单目深度估计的技术，同时学习如何展示描述各类技术。</p>
+<h3 id="11月28日">
+<a class="header-anchor" href="#11%e6%9c%8828%e6%97%a5"></a>
+11月28日
+</h3><p>继续阅读综述，整理TransNeXt中的聚合注意力模块，考虑引入R-MSFM以实现同时看近处细节也能看远处上下文。</p>
+<h3 id="11月29日">
+<a class="header-anchor" href="#11%e6%9c%8829%e6%97%a5"></a>
+11月29日
+</h3><p>回顾Slot Attention方法，学习FT-DINOSAUR，考虑迁移其Slot Attention汇聚汇聚大范围同中物体的信息，和冻结教师特征</p>
+<h2 id="二本周学习总结">
+<a class="header-anchor" href="#%e4%ba%8c%e6%9c%ac%e5%91%a8%e5%ad%a6%e4%b9%a0%e6%80%bb%e7%bb%93"></a>
+二、本周学习总结
+</h2><p>阅读综述，了解单目深度估计相关技术，整理已经阅读过的文献，挑选出可用模块，考虑其迁入后对项目后续的帮助以及思考存在的迁移难点或迁移后会导致的问题。</p>
+<h2 id="三下周学习计划">
+<a class="header-anchor" href="#%e4%b8%89%e4%b8%8b%e5%91%a8%e5%ad%a6%e4%b9%a0%e8%ae%a1%e5%88%92"></a>
+三、下周学习计划
+</h2><p>继续整理已阅读过的文献，整理其可用模块，制成汇报ppt</p>
+        
+        <hr><p>本文2026-11-29首发于<a href='https://yongw2595.github.io/'>reimu</a>，最后修改于2026-11-29</p>]]>
+      </description>
+      
+    </item>
+    
+    
+
+    <item>
+      <title>2026年11月16日—11月22日学习周报</title>
+      <link>https://yongw2595.github.io/post/2026-11-22-weekly-report/</link>
+      <pubDate>Sun, 22 Nov 2026 17:00:00 &#43;0800</pubDate>
+      <author>xxx@example.com (reimu)</author>
+      <guid>https://yongw2595.github.io/post/2026-11-22-weekly-report/</guid>
+      <description>
+        <![CDATA[<h1>2026年11月16日—11月22日学习周报</h1><p>作者：reimu（xxx@example.com）</p>
+        
+          <h1 id="2026年11月16日11月22日学习周报">
+<a class="header-anchor" href="#2026%e5%b9%b411%e6%9c%8816%e6%97%a511%e6%9c%8822%e6%97%a5%e5%ad%a6%e4%b9%a0%e5%91%a8%e6%8a%a5"></a>
+2026年11月16日—11月22日学习周报
+</h1><h2 id="一本周学习内容">
+<a class="header-anchor" href="#%e4%b8%80%e6%9c%ac%e5%91%a8%e5%ad%a6%e4%b9%a0%e5%86%85%e5%ae%b9"></a>
+一、本周学习内容
+</h2><h3 id="11月16日">
+<a class="header-anchor" href="#11%e6%9c%8816%e6%97%a5"></a>
+11月16日
+</h3><p>阅读 RAFT，重点理解它放弃由粗到细级联的原因：在 1/32、1/64 这类粗分辨率上误差难以恢复，快速移动的小物体容易在早期丢失，多级级联的训练成本也高。RAFT 改为固定 1/8 分辨率，把“由粗到细”换成在同一分辨率上反复修正。</p>
+<h3 id="11月17日">
+<a class="header-anchor" href="#11%e6%9c%8817%e6%97%a5"></a>
+11月17日
+</h3><p>继续阅读RAFT，总结R-MSFM受RAFT启发的循环细化思路，以及如何根据项目特点将方法迁移到本项目。</p>
+<h3 id="11月18日">
+<a class="header-anchor" href="#11%e6%9c%8818%e6%97%a5"></a>
+11月18日
+</h3><p>阅读 U²Flow。了解它的网络仍沿用 RAFT 的循环更新，加上五个围绕“逐像素不确定性 σ²”的模块：生成 σ² 的头、用它精化光流、用它监督、用它筛像素、用它做双向融合。将不确定性从事后输出的副产物变为参与推理的中间变量。</p>
+<h3 id="11月19日">
+<a class="header-anchor" href="#11%e6%9c%8819%e6%97%a5"></a>
+11月19日
+</h3><p>阅读 IEBins。了解把深度范围分成少量 bin，用概率加权得到深度，取深度所在的 bin 作为下一轮的划分范围继续细化；为避免真值刚好落在 bin 外，按本轮候选深度分布的标准差弹性扩宽 bin，扩宽后仍小于原范围。</p>
+<h3 id="11月20日">
+<a class="header-anchor" href="#11%e6%9c%8820%e6%97%a5"></a>
+11月20日
+</h3><p>继续 IEBins 的结构部分：Swin Transformer 提取 1/4 到 1/32 的特征金字塔，跳跃连接把较细的特征送入解码器补细节；GRU 结合候选深度、图像上下文和旧状态逐轮更新，由重置门和更新门控制新旧信息的混合。这与U-NET的框架很相似。</p>
+<h3 id="11月21日">
+<a class="header-anchor" href="#11%e6%9c%8821%e6%97%a5"></a>
+11月21日
+</h3><p>阅读 Depth Pro 2。它针对单帧时序差、多帧边缘糊这一取舍，直接在原生分辨率上切 patch，并让部分 Transformer 层做跨帧注意力，在保住边界细节的同时获得时序一致性。这一点与 RAFT 固定分辨率、不在多个尺度上反复评估的思路相通。</p>
+<h3 id="11月22日">
+<a class="header-anchor" href="#11%e6%9c%8822%e6%97%a5"></a>
+11月22日
+</h3><p>复习机械学习的知识，整理笔记，备考机器学习考试</p>
+<h2 id="二本周学习总结">
+<a class="header-anchor" href="#%e4%ba%8c%e6%9c%ac%e5%91%a8%e5%ad%a6%e4%b9%a0%e6%80%bb%e7%bb%93"></a>
+二、本周学习总结
+</h2><p>本周主要阅读文献，总结各篇文献的设计思路，学习R-MSFM的部分思想来源RAFT，了解如何迁移模块。通过其他文献的学习，积累轻量化，让不确定性变成参与推理中间变量，平衡边缘锐度和时序一致性等模块思路，为后续做项目积累素材。</p>
+<h2 id="三下周学习计划">
+<a class="header-anchor" href="#%e4%b8%89%e4%b8%8b%e5%91%a8%e5%ad%a6%e4%b9%a0%e8%ae%a1%e5%88%92"></a>
+三、下周学习计划
+</h2><p>继续学习相关文献，整理总结先前阅读过的文献，将先前学过的各类模块，网络结构串联起来，提出自己的想法，并制作串讲ppt</p>
+        
+        <hr><p>本文2026-11-22首发于<a href='https://yongw2595.github.io/'>reimu</a>，最后修改于2026-11-22</p>]]>
+      </description>
+      
+    </item>
     
     
 
